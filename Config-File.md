@@ -1,21 +1,21 @@
-scsd supports ini style config file. It consists of multiple sections
+scsd supports ini style config file. It consists of multiple sections and all sections/entries are optional. Default value…
 
-- [General](#General)(Optional): General Options
-- Rotation(#Rotation)(Optional): How to rotate the versions
-- Log(#Log)(Optional): Logging behavior for scsd
-- Notifier(#Notifier): Notification behavior when scsd exit
-- Target(#Target): What sorts of games should scsd target to
+- [General](#General): General Options
+- [Rotation](#Rotation): How to rotate the versions
+- [Log](#Log)(Optional): Logging behavior for scsd
+- [Notifier](#Notifier): Notification behavior when scsd exit
+- [Target](#Target): What sorts of games should scsd target to
 
 
-## General
+## `General`
 
-## Rotation
+## `Rotation`
 
-## Log
+## `Log`
 
-## Notifier
+## `Notifier`
 
-## Target
+## `Target`
 
 ## Example File
 [TODO]
