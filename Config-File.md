@@ -1,8 +1,8 @@
-scsd supports ini style config file. It consists of multiple sections and all sections/entries are optional. Default value will be used if not specified
+scsd supports ini style config file. It consists of multiple sections and all sections/entries are optional. Default value will be used if not specified.
 
 - [General](#General): General Options
 - [Rotation](#Rotation): How to rotate the versions
-- [Log](#Log)(Optional): Logging behavior for scsd
+- [Log](#Log): Logging behavior for scsd
 - [Notifier](#Notifier): Notification behavior when scsd exit
 - [Target](#Target): What sorts of games should scsd target to
 
@@ -11,7 +11,7 @@ scsd supports ini style config file. It consists of multiple sections and all se
 - `save_dir`
     - Type: path
     - Default: `./data`
-    - Description: Where to save the saves, logs and session files
+    - Description: Where to save the saves, logs and session files.
 
 ## `Rotation`
 - `rotation`
@@ -22,12 +22,12 @@ scsd supports ini style config file. It consists of multiple sections and all se
 ## `Log`
 - `log_level`
     - Type: int
-    - Default: 2
+    - Default: `2`
     - Description: How detail should scsd log
-        - 0: Show Error messages only
-        - 1: Show Error and Warning messages only
-        - 2: Show Error, Warning and INFO messages only
-        - 3: Show Error, Warning and INFO and DEBUG messages
+        - `0`: Show Error messages only
+        - `1`: Show Error and Warning messages only
+        - `2`: Show Error, Warning and INFO messages only
+        - `3`: Show Error, Warning and INFO and DEBUG messages
 
 ## `Notifier`
 - `notifier`:
@@ -38,12 +38,12 @@ scsd supports ini style config file. It consists of multiple sections and all se
         - `discord`: Send to discord. `webhook` required
 - `level`:
     - Type: int
-    - Default: 1
+    - Default: `1`
     - Description: How detailed is the notification message
-        - 0: Don't send notification
-        - 1: Show what games are updated
-        - 2: Level 1 + show which files are updated
-        - 3: Level 2 + show the files updated with timestamp change
+        - `0`: Don't send notification
+        - `1`: Show what games are updated
+        - `2`: Level 1 + show which files are updated
+        - `3`: Level 2 + show the files updated with timestamp change
 - `notify_if_no_change`:
     - Type: bool
     - Default: False
@@ -68,4 +68,4 @@ scsd supports ini style config file. It consists of multiple sections and all se
     - Example: `list = 7, 12, 23`
 
 ## Example File
-A sample file directly in repo
+Please take a look at [scsd.conf.sample](https://github.com/pyscsd/steamCloudSaveDownloader/blob/master/scsd.conf.sample)
