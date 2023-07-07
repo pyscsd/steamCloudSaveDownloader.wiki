@@ -36,6 +36,7 @@ scsd supports ini style config file. It consists of multiple sections and all se
     - Description: How to notify when scsd finish or encounter error. Supported method.
         - Empty string (""): Do nothing
         - `discord`: Send to discord. `webhook` required
+        - `script`: Send to discord. `path` required
 - `level`:
     - Type: int
     - Default: `1`
@@ -52,6 +53,10 @@ scsd supports ini style config file. It consists of multiple sections and all se
     - Type: str
     - Default: ""
     - Description: Required if `notifier` is `discord`. The webhook url for the channel to send to
+- `path`:
+    - Type: str
+    - Default: ""
+    - Description: Required if `notifier` is `script`. `scsd` will invoke the script and pass a single argument to the script.
 
 ## `Target`
 - `mode`:
