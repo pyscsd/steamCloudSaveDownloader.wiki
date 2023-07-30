@@ -5,6 +5,7 @@ scsd supports ini style config file. It consists of multiple sections and all se
 - [Log](#Log): Logging behavior for scsd
 - [Notifier](#Notifier): Notification behavior when scsd exit
 - [Target](#Target): What sorts of games should scsd target to
+- [Danger Zone](#Danger-Zone): Advanced options that should not be fiddled without extra care
 
 
 ## `General`
@@ -71,6 +72,12 @@ scsd supports ini style config file. It consists of multiple sections and all se
     - Default: ""
     - Description: The list to include or exclude from download
     - Example: `list = 7, 12, 23`
+
+## `Danger Zone`
+- `wait_interval`:
+    - Type: comma separated int
+    - Default: `3, 5`
+    - Description: Interval to wait between each web requests. The default is to wait for 3 ~ 5 (inclusive) seconds. This is to prevent Steam consider our requests as DDoS attack. Lowering this value will speedup the download process but increase the risk.
 
 ## Example File
 Please take a look at [scsd.conf.sample](https://github.com/pyscsd/steamCloudSaveDownloader/blob/master/scsd.conf.sample)
