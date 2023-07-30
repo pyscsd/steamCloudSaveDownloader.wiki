@@ -5,7 +5,7 @@ scsd supports ini style config file. It consists of multiple sections and all se
 - [Log](#log): Logging behavior for scsd
 - [Notifier](#notifier): Notification behavior when scsd exit
 - [Target](#target): What sorts of games should scsd target to
-- [Danger Zone](#danger-Zone): Advanced options that should not be fiddled without extra care
+- [Danger Zone](#danger-zone): Advanced options that should not be fiddled without extra care
 
 
 ## `General`
