@@ -13,6 +13,13 @@ scsd supports ini style config file. It consists of multiple sections and all se
     - Type: path
     - Default: `./data`
     - Description: Where to save the saves, logs and session files.
+- `2fa`
+    - Type: str
+    - Default: `mobile`
+    - Possible values: `mobile`, `mail`
+    - Description: How the 2FA code should be sent.
+        - `mobile`: If the code is sent to Steam Mobile Authenticator
+        - `mail`: If the code is sent to Email
 
 ## `Rotation`
 - `rotation`
