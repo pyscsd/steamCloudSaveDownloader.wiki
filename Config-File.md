@@ -64,7 +64,7 @@ scsd supports ini style config file. It consists of multiple sections and all se
 - `path`:
     - Type: str
     - Default: ""
-    - Description: Required if `notifier` is `script`. `scsd` will invoke the script and pass a single argument to the script.
+    - Description: Required if `notifier` is `script`. `scsd` will invoke the script and pass a single string argument (file changes) to the script. Make sure the script is executable.
 
 ## `Target`
 - `mode`:
